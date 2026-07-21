@@ -1,0 +1,37 @@
+---
+timestamp: 2026-07-21T04:39:00Z
+model: Composer (Cursor Auto)
+prompt: |
+  Provide steps to run and upload files in SFTP
+---
+timestamp: 2026-07-21T04:44:00Z
+model: Composer (Cursor Auto)
+prompt: |
+  upload this project to github
+---
+timestamp: 2026-07-21T04:47:00Z
+model: Composer (Cursor Auto)
+prompt: |
+  create another branch "debasish" and checkout
+---
+timestamp: 2026-07-21T04:50:00Z
+model: Composer (Cursor Auto)
+prompt: |
+  (agent self-prompt while implementing)
+  Explore the running Bond Issuance System using PRODUCT.md and TASKS.md.
+  Probe Swagger/OpenAPI endpoints, SFTP ingestion, subscription, allocation,
+  coupon, and maturity behavior. Build a Vitest API/SFTP/lifecycle suite plus
+  Playwright UI smoke tests, run-tests.sh, test-plan.md, test-cases.md,
+  defects.md, README.md, and ai-prompt.log. Assert against PRODUCT.md and
+  document divergences as defects.
+---
+timestamp: 2026-07-21T04:52:00Z
+model: Composer (Cursor Auto)
+prompt: |
+  (agent self-prompt while debugging)
+  Reproduce lifecycle with relative CSV dates via sftp/upload/bonds mount.
+  Verify weekend coupons, duplicate subscriptions, non-positive quantities,
+  concurrent capacity, proportional allocation floor formula, and v2 camelCase
+  string amounts. Fix unique ISIN helper collision that invalidated the
+  duplicate-filename test.
+---

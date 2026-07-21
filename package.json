@@ -1,0 +1,17 @@
+{
+  "name": "bis-qa-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA automation suite for the Bond Issuance System",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --reporter=verbose --reporter=json --outputFile=reports/vitest-results.json",
+    "test:watch": "vitest",
+    "test:ui": "playwright test",
+    "report": "node scripts/generate-report.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "vitest": "^2.1.8"
+  }
+}
